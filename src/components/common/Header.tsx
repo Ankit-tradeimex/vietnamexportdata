@@ -16,6 +16,8 @@ import {
 import { withLocale, type Locale } from '@/lib/i18n';
 import { navItems, type NavChild, type NavItem } from '@/lib/navigation';
 import ThemeToggle from './ThemeToggle';
+import LanguageSwitcher from './LanguageSwitcher';
+import Image from 'next/image';
 
 /* ------------------------------------------------------------------ */
 /* Data                                                                */
@@ -431,10 +433,11 @@ export default function Header({ locale }: HeaderProps) {
           aria-label="Vietnam Export Data, home"
           className={`flex shrink-0 items-center gap-3 rounded-xl ${focusRing}`}
         >
-          <LogoMark />
+          {/* <LogoMark />
           <span className="font-heading text-lg font-bold tracking-tight text-ink sm:text-xl dark:text-[#f1f6f9]">
             Vietnam <span className="text-brand">Export</span> Data
-          </span>
+          </span> */}
+          <Image alt="TradeImex Logo" src="/assets/images/logos/logo.png" width={100} height={80} />
         </Link>
 
         {/* Desktop navigation */}
@@ -463,6 +466,7 @@ export default function Header({ locale }: HeaderProps) {
         </div>
 
         <div className="hidden items-center gap-3 xl:flex">
+          <LanguageSwitcher />
           <ThemeToggle />
           <AiSearchLink locale={locale} />
 
@@ -484,6 +488,7 @@ export default function Header({ locale }: HeaderProps) {
 
         {/* Mobile toggle */}
         <div className="flex items-center gap-2 xl:hidden">
+          <LanguageSwitcher />
           <ThemeToggle />
           <button
             type="button"

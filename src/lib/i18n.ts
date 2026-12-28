@@ -38,3 +38,16 @@ export function withLocale(path: string, locale: Locale): string {
 
   return path === '/' ? `/${locale}` : `/${locale}${path}`;
 }
+
+export const localeLabels: Record<Locale, string> = {
+  en: 'English',
+  vi: 'Tiếng Việt',
+};
+
+export function splitLocale(pathname: string): { locale: Locale; path: string } {
+  const firstPart = pathname.split('/')[1];
+  if (isLocale(firstPart) && firstPart !== defaultLocale) {
+    return { locale: firstPart, path: pathname.slice(firstPart.length + 1) || '/' };
+  }
+  return { locale: defaultLocale, path: pathname };
+}

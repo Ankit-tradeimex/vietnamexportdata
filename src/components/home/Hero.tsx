@@ -31,7 +31,7 @@ const PORTS = [
   'Jebel Ali',
   'Santos',
 ];
-const HEADLINE_WORDS: string[] = ['motion.', 'real time.', 'detail.'];
+const HEADLINE_WORDS: string[] = ['with precision.', 'with clarity.', 'with confidence.'];
 
 const LONGEST_WORD = HEADLINE_WORDS.reduce((longest, word) =>
   word.length > longest.length ? word : longest,
@@ -137,10 +137,10 @@ export default function Hero() {
 
         <h1
           id="hero-title"
-          aria-label="See Vietnam’s trade in motion"
-          className="mt-[22px] text-[length:clamp(42px,6vw,88px)] font-bold leading-[1.08] tracking-[-0.045em] text-[#18364b] [text-shadow:0_2px_24px_rgba(255,255,255,0.72)] dark:text-[#f1f6f9] dark:[text-shadow:0_2px_24px_rgba(0,0,0,0.5)] max-[640px]:text-[length:clamp(40px,10vw,58px)]"
+          aria-label="Unlock Vietnam trade intelligence"
+          className="mt-[22px] text-[length:clamp(42px,6vw,78px)] font-bold leading-[1.08] tracking-[-0.045em] text-[#18364b] [text-shadow:0_2px_24px_rgba(255,255,255,0.72)] dark:text-[#f1f6f9] dark:[text-shadow:0_2px_24px_rgba(0,0,0,0.5)] max-[640px]:text-[length:clamp(40px,10vw,58px)]"
         >
-          <span className="block">See Vietnam’s trade</span>
+          <span className="block">Unlock Vietnam trade intelligence</span>
           <span className="block">
             in{' '}
             <span className="inline-grid align-baseline text-left">
@@ -166,8 +166,9 @@ export default function Hero() {
         </h1>
 
         <p className="mt-5 max-w-[580px] text-[length:clamp(16px,1.5vw,19px)] leading-[1.65] text-[#536f82] dark:text-[#9fb6c5] max-[640px]:max-w-[420px] max-[640px]:text-[15px]">
-          Shipment-level intelligence on every import and export. Mapped, ranked and ready for your
-          next decision.
+          Explore comprehensive Vietnam import and export data with shipment-level insights into
+          products, HS codes, exporters, importers, and global trading partners. Discover market
+          opportunities and make informed decisions with actionable Vietnam trade intelligence.
         </p>
 
         <div className="mt-[26px] flex flex-wrap justify-center gap-3 max-[520px]:w-full">

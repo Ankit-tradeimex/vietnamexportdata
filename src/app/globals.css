@@ -9,6 +9,9 @@
   --color-accent: #159eb5;
   --color-ink: #234b63;
 }
+body {
+  @apply bg-white text-[#172b3b] dark:bg-[#0a1b28] dark:text-[#e6eef3];
+}
 @layer base {
   h1,
   h2,

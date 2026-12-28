@@ -4,6 +4,7 @@ import { defaultLocale, isLocale, locales } from '@/lib/i18n';
 import Header from '@/components/common/Header';
 import ThemeProvider from '@/components/providers/ThemeProvider';
 import '../../globals.css';
+import Footer from '@/components/common/Footer';
 
 export const metadata: Metadata = {
   title: 'Vietnam Export Data',
@@ -28,6 +29,7 @@ export default async function RootLayout({ children, params }: LayoutProps<'/[lo
         <ThemeProvider>
           <Header locale={lang} />
           {children}
+          <Footer locale={lang} />
         </ThemeProvider>
       </body>
     </html>
