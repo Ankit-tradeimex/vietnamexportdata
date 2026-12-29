@@ -76,3 +76,9 @@ body {
     opacity: 0.55;
   }
 }
+
+@keyframes ai-border {
+  to {
+    background-position: 200% 0;
+  }
+}

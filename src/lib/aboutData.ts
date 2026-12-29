@@ -19,17 +19,17 @@ export type AboutContent = {
 /** Built-in English text. The CMS can replace it later. Edit freely. */
 export const defaultAbout: AboutContent = {
   eyebrow: 'About the data',
-  title: 'What is Vietnam export import data?',
+  title: 'Vietnam Trade Data – Unlock Insights with Verified Vietnam Import-Export Customs Data',
   paragraphs: [
-    'Vietnam export import data is the record of goods that enter and leave the country, built from customs declarations. Each record describes a shipment: what moved, how much it was worth, and where it went or came from.',
-    'Taken together, these records show who is trading, which products are moving and which countries Vietnam trades with. Instead of guessing, exporters, importers, logistics teams and analysts can see real trade activity.',
-    'Vietnam Export Data brings these records into one searchable place. Search by product, HS code or company, ask questions in plain language with AI search, or request a custom report.',
+    "In today’s world of fast-paced trade and global uncertainty, what you don’t know about trade data can cost you. That’s why we exist—not just to show you numbers but to decode Vietnam's import-export landscape into strategic clarity with Vietnam trade data.",
+    'Access the most comprehensive and accurate Vietnam import-export data reports sourced directly from Vietnam Customs. Transform raw trade data into a global strategy with Vietnam’s most comprehensive import-export intelligence platform and a top Vietnam trade data provider – VietnamExportdata. Make confident business decisions with deep trade intelligence designed for global traders, manufacturers, import-export businesses, and market analysts.',
+    'Our platform provides comprehensive, verified, and searchable Vietnam customs data & Vietnam shipment data to help you make smarter trade decisions and grow your business across borders.',
   ],
   points: [
-    'Export and import records',
-    'Search by product, HS code or company',
-    'AI-assisted search in plain language',
-    'Custom reports on request',
+    'Simultaneous Vietnam Trade Insights',
+    'Improved Decision-Making',
+    'Increased Transparency',
+    'Enhanced Marketing',
   ],
   caption: 'Customs-based trade records',
   images: {

@@ -40,12 +40,12 @@ export default function AboutData({ data = defaultAbout }: AboutDataProps) {
 
           <h2
             id="about-data-title"
-            className="mt-4 text-3xl font-bold leading-tight tracking-tight text-ink sm:text-4xl lg:text-[44px] dark:text-[#f1f6f9]"
+            className="mt-4 text-3xl font-bold leading-tight tracking-tight text-ink sm:text-4xl dark:text-[#f1f6f9]"
           >
             {data.title}
           </h2>
 
-          <div className="mt-5 space-y-4 text-[15px] leading-7 text-[#536f82] sm:text-base dark:text-[#9fb6c5]">
+          <div className="mt-5 text-sm space-y-4 leading-7 text-[#536f82] dark:text-[#9fb6c5]">
             {data.paragraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
