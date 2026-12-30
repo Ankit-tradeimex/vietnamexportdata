@@ -119,9 +119,9 @@ export default function Hero() {
         className="absolute inset-0 z-[-1] bg-[radial-gradient(ellipse_at_50%_82%,rgba(80,167,198,0.16),transparent_48%),linear-gradient(180deg,#fbfdff_0%,#f2f8fc_66%,#eaf4fa_100%)] dark:bg-[radial-gradient(ellipse_at_50%_82%,rgba(40,130,170,0.24),transparent_50%),linear-gradient(180deg,#06121b_0%,#0a1b28_66%,#0d2333_100%)]"
         aria-hidden="true"
       >
-        <i className="pointer-events-none absolute -left-[190px] top-[18%] size-[420px] rounded-full bg-[#72c6d7] opacity-20 blur-[75px] dark:opacity-[0.14]" />
-        <i className="pointer-events-none absolute -right-[180px] top-[24%] size-[420px] rounded-full bg-[#f1a7a0] opacity-20 blur-[75px] dark:bg-[#d94f55] dark:opacity-[0.12]" />
-        <i className="pointer-events-none absolute -bottom-[280px] left-[42%] size-[420px] rounded-full bg-[#8ab9df] opacity-20 blur-[75px] dark:bg-[#2d86b8] dark:opacity-[0.18]" />
+        <i className="pointer-events-none absolute -left-[190px] hidden sm:block top-[18%] size-[300px] rounded-full bg-[#72c6d7] opacity-20 blur-[75px] dark:opacity-[0.14]" />
+        <i className="pointer-events-none absolute -right-[180px] hidden sm:block top-[24%] size-[300px] rounded-full bg-[#f1a7a0] opacity-20 blur-[75px] dark:bg-[#d94f55] dark:opacity-[0.12]" />
+        <i className="pointer-events-none absolute -bottom-[280px] hidden sm:block left-[42%] size-[300px] rounded-full bg-[#8ab9df] opacity-20 blur-[75px] dark:bg-[#2d86b8] dark:opacity-[0.18]" />
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(35,75,99,0.16)_1px,transparent_1px),linear-gradient(90deg,rgba(35,75,99,0.16)_1px,transparent_1px)] bg-[size:58px_58px] opacity-30 [mask-image:linear-gradient(to_bottom,transparent_4%,#000_55%,transparent_100%)] dark:bg-[linear-gradient(rgba(120,190,230,0.09)_1px,transparent_1px),linear-gradient(90deg,rgba(120,190,230,0.09)_1px,transparent_1px)] dark:opacity-20" />{' '}
       </div>
 
@@ -210,7 +210,6 @@ export default function Hero() {
         <p className="sr-only">
           Animated globe showing shipping lanes from Vietnam to ports around the world.
         </p>
-        {/* theme="auto" follows <html class="dark"> or the OS setting */}
         <GlobeScene onUnsupported={() => setNoWebgl(true)} />
       </div>
 
@@ -336,11 +335,11 @@ export default function Hero() {
         className="absolute inset-x-0 bottom-0 z-[6] overflow-hidden border-t border-[rgba(194,213,226,0.8)] bg-[rgba(247,251,253,0.78)] py-[18px] backdrop-blur-[12px] [mask-image:linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)] dark:border-[rgba(60,100,125,0.5)] dark:bg-[rgba(8,20,30,0.72)] max-[640px]:py-[13px]"
         aria-hidden="true"
       >
-        <div className="flex w-max animate-[hero-marquee_60s_linear_infinite] motion-reduce:animate-none">
+        <div className="flex w-max  animate-[hero-marquee_60s_linear_infinite] motion-reduce:animate-none">
           {[...PORTS, ...PORTS].map((port, i) => (
             <span
               key={i}
-              className={`inline-flex items-center whitespace-nowrap text-[12px] font-medium uppercase leading-[normal] tracking-[0.1em] text-[#648093] after:mx-6 after:text-[14px] after:text-[#d36a69] after:content-['·'] dark:text-[#7d97a8] dark:after:text-[#ff6a70] max-[640px]:text-[10px]`}
+              className={`inline-flex items-center whitespace-wrap text-[12px] font-medium uppercase leading-[normal] tracking-[0.1em] text-[#648093] after:mx-6 after:text-[14px] after:text-[#d36a69] after:content-['·'] dark:text-[#7d97a8] dark:after:text-[#ff6a70] max-[640px]:text-[10px]`}
             >
               {port}
             </span>

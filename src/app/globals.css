@@ -76,9 +76,62 @@ body {
     opacity: 0.55;
   }
 }
-
-@keyframes ai-border {
-  to {
-    background-position: 200% 0;
+@keyframes ai-progress {
+  from {
+    width: 0;
   }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes ai-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ai-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.ai-scene {
+  --s-bg1: #f7fbfd;
+  --s-bg2: #dcecf3;
+  --s-plat: #e8f2f7;
+  --s-plat2: #b7d0dc;
+  --s-body: #ffffff;
+  --s-body2: #c9dde7;
+  --s-robot: #ffffff;
+  --s-ink: #234b63;
+  --s-line: #234b63;
+  --s-glow: #1597ad;
+  --s-glow2: #3fbad0;
+  --s-accent: #d94f55;
+}
+
+.dark .ai-scene {
+  --s-bg1: #0f2a3d;
+  --s-bg2: #071520;
+  --s-plat: #14354a;
+  --s-plat2: #0a2232;
+  --s-body: #2a5a78;
+  --s-body2: #12364d;
+  --s-robot: #e6eef3;
+  --s-ink: #0a1b28;
+  --s-line: #4cc2d8;
+  --s-glow: #159eb5;
+  --s-glow2: #4cc2d8;
+  --s-accent: #ff7a80;
 }

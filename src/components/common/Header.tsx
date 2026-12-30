@@ -419,7 +419,7 @@ export default function Header({ locale }: HeaderProps) {
   }, [mobileOpen]);
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5">
+    <header className="sticky inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5">
       <nav
         aria-label="Main"
         className={`mx-auto flex w-full  items-center justify-between gap-4 rounded-2xl border px-3 py-2.5 backdrop-blur-xl transition-all duration-300 ${
