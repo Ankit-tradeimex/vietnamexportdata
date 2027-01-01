@@ -135,3 +135,18 @@ body {
   --s-glow2: #4cc2d8;
   --s-accent: #ff7a80;
 }
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-rev {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
